@@ -31,6 +31,11 @@ public class Challenge {
 
             int inp = input.nextInt();
 
+            while (inp < 1 || inp > 4) {
+                System.out.println("Choose correct option");
+                inp = input.nextInt();
+            }
+
             while (fileScanner.hasNextLine()) 
             {
                 String line = fileScanner.nextLine();
